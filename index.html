@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Conditionals Activity — Grade Calculator &amp; Decision Maker</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=DM+Sans:wght@400;500;600;700&display=swap"
+              rel="stylesheet">
+        <link href="styles/style.css" rel="stylesheet"/>
+    </head>
+    <body>
+
+        <!-- ── Header ── -->
+        <header class="page-header">
+            <h1>🎯 Grade Calculator &amp; Decision Maker</h1>
+            <p>Practice conditionals by building 4 interactive features</p>
+            <div class="todo-counter">10 TODOs &nbsp;·&nbsp; if/else &nbsp;·&nbsp; switch &nbsp;·&nbsp; comparison ops
+                &nbsp;·&nbsp; logical ops
+            </div>
+        </header>
+
+        <!-- ── App Grid ── -->
+        <div class="app-grid">
+
+            <!-- ═══════════════════════════════════════════════ -->
+            <!-- FEATURE 1: Grade Calculator (if/else chain)    -->
+            <!-- ═══════════════════════════════════════════════ -->
+            <div class="feature-card">
+                <div class="card-badge badge-green">FEATURE 1 · if/else</div>
+                <h2>📊 Grade Calculator</h2>
+                <p class="desc">Enter a score (0–100) and get the letter grade. Uses an if/else chain.</p>
+
+                <label for="scoreInput">enter score (0–100)</label>
+                <input type="number" id="scoreInput" min="0" max="100" placeholder="85">
+                <button id="gradeBtn">Check Grade</button>
+                <div class="output" id="gradeOutput">Result will appear here…</div>
+            </div>
+
+            <!-- ═══════════════════════════════════════════════ -->
+            <!-- FEATURE 2: Age-Based Ticket Pricer (comparison + logical) -->
+            <!-- ═══════════════════════════════════════════════ -->
+            <div class="feature-card">
+                <div class="card-badge badge-purple">FEATURE 2 · comparison + logical</div>
+                <h2>🎟️ Ticket Pricer</h2>
+                <p class="desc">Enter an age and whether it's a weekend. Uses comparison operators and logical
+                    AND/OR.</p>
+
+                <label for="ageInput">enter age</label>
+                <input type="number" id="ageInput" min="0" max="120" placeholder="25">
+                <label for="weekendSelect">is it a weekend?</label>
+                <select id="weekendSelect">
+                    <option value="no">No — Weekday</option>
+                    <option value="yes">Yes — Weekend</option>
+                </select>
+                <button id="ticketBtn">Get Price</button>
+                <div class="output" id="ticketOutput">Result will appear here…</div>
+            </div>
+
+            <!-- ═══════════════════════════════════════════════ -->
+            <!-- FEATURE 3: Day Planner (switch statement)      -->
+            <!-- ═══════════════════════════════════════════════ -->
+            <div class="feature-card">
+                <div class="card-badge badge-yellow">FEATURE 3 · switch</div>
+                <h2>📅 Day Planner</h2>
+                <p class="desc">Pick a day of the week and get a suggested activity. Uses a switch statement.</p>
+
+                <label for="daySelect">pick a day</label>
+                <select id="daySelect">
+                    <option value="">— choose —</option>
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                    <option value="sunday">Sunday</option>
+                </select>
+                <button id="dayBtn">Plan It</button>
+                <div class="output" id="dayOutput">Result will appear here…</div>
+            </div>
+
+            <!-- ═══════════════════════════════════════════════ -->
+            <!-- FEATURE 4 (BONUS): Temp Advisor (if/else + logical) -->
+            <!-- ═══════════════════════════════════════════════ -->
+            <div class="feature-card">
+                <div class="card-badge badge-red">BONUS · if/else + logical</div>
+                <h2>🌡️ Temperature Advisor</h2>
+                <p class="desc">Enter a temperature and whether it's raining. Get clothing advice using if/else +
+                    logical operators.</p>
+
+                <label for="tempInput">enter temperature (°F)</label>
+                <input type="number" id="tempInput" placeholder="72">
+                <label for="rainSelect">is it raining?</label>
+                <select id="rainSelect">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                </select>
+                <button id="tempBtn">Get Advice</button>
+                <div class="output" id="tempOutput">Result will appear here…</div>
+            </div>
+
+        </div>
+
+    </body>
+</html>
